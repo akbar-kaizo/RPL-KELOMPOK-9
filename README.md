@@ -7,39 +7,72 @@
 
 **ONE LAND, TWO PLANTS, ONE DIGITAL WORLD.**
 
-A Digital Twin-Based Web Application for Monitoring Plant Growth
+Sistem Digital Twin untuk Monitoring dan Visualisasi
+Pertumbuhan Tanaman Jahe dan Serai Berbasis Web.
 
-![Digital Twin](https://img.shields.io/badge/Digital_Twin-Agriculture-22c55e?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Web-blue?style=for-the-badge)
-![Monitoring](https://img.shields.io/badge/Monitoring-Manual-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Development-purple?style=for-the-badge)
+![Digital Twin](https://img.shields.io/badge/AGRICULTURE-DIGITAL_TWIN-22c55e?style=for-the-badge&logo=leaf&logoColor=white)
+![Smart Farming](https://img.shields.io/badge/SMART-FARMING-0ea5e9?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-WEB-2563eb?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-DEVELOPMENT-a855f7?style=for-the-badge)
 
 ---
 
+### 🌿 "FROM REAL PLANTS TO DIGITAL REPRESENTATION"
+
+**Monitoring Pertumbuhan Jahe dan Serai dalam Satu Lingkungan Digital**
+
 </div>
 
-## 🌿 ABOUT THE PROJECT
+---
 
-**Agriculture Digital Twin System** merupakan project pengembangan sistem berbasis web yang menerapkan konsep Digital Twin dalam bidang pertanian, khususnya untuk monitoring pertumbuhan tanaman jahe dan serai.
+## 🌐 ABOUT THE PROJECT
 
-Sistem ini menghubungkan kondisi tanaman di dunia nyata dengan representasi digital sehingga perkembangan tanaman dapat dicatat, dipantau, divisualisasikan, dan dianalisis melalui lingkungan virtual.
+**Agriculture Digital Twin System** merupakan project pengembangan perangkat lunak yang menerapkan konsep Digital Twin dalam bidang pertanian, khususnya untuk monitoring pertumbuhan tanaman jahe dan serai pada lahan pertanian.
 
-Data pertumbuhan diperoleh melalui pengamatan langsung dan input manual pengguna tanpa menggunakan perangkat sensor tambahan.
+Project ini menghubungkan objek tanaman di dunia nyata dengan representasi digital sehingga perkembangan tanaman dapat dicatat, dipantau, divisualisasikan, dan dianalisis melalui sebuah aplikasi berbasis web.
+
+Sistem menggunakan metode pengamatan langsung dan input data manual tanpa memerlukan perangkat sensor maupun perangkat keras tambahan.
+
+### 🌱 REAL WORLD ↔ DIGITAL WORLD
 
 | 🌱 REAL WORLD | 🔄 CONNECTION | 💻 DIGITAL WORLD |
-|---|---|---|
-| Tanaman jahe | Data monitoring | Representasi digital jahe |
-| Tanaman serai | Data monitoring | Representasi digital serai |
-| Kondisi lahan | Input pengamatan | Visualisasi kondisi lahan |
+|:---:|:---:|:---:|
+| Tanaman Jahe | Data Pengamatan | Digital Twin Jahe |
+| Tanaman Serai | Data Pengamatan | Digital Twin Serai |
+| Kondisi Lahan | Dokumentasi | Visualisasi Digital |
+| Pertumbuhan Tanaman | Riwayat Data | Grafik Pertumbuhan |
 
 ---
 
 ## ⚡ PROJECT HIGHLIGHTS
 
-| 🌱 Smart Monitoring | 🧠 Digital Twin | 🌐 Virtual Environment |
-|:---:|:---:|:---:|
-| Monitoring tanaman | Representasi digital | Lingkungan virtual |
-| Data pertumbuhan | Visualisasi tanaman | Simulasi perkembangan |
+<table align="center">
+<tr>
+<td align="center" width="33%">
+<h2>🌱</h2>
+<b>SMART MONITORING</b>
+<p>Monitoring pertumbuhan tanaman secara berkala.</p>
+</td>
+<td align="center" width="33%">
+<h2>🧠</h2>
+<b>DIGITAL TWIN</b>
+<p>Representasi digital tanaman jahe dan serai.</p>
+</td>
+<td align="center" width="33%">
+<h2>🌐</h2>
+<b>VIRTUAL ENVIRONMENT</b>
+<p>Visualisasi kondisi tanaman dalam lingkungan digital.</p>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+![Manual Monitoring](https://img.shields.io/badge/01-MANUAL_MONITORING-22c55e?style=flat-square)
+![Digital Visualization](https://img.shields.io/badge/02-DIGITAL_VISUALIZATION-0ea5e9?style=flat-square)
+![Growth Analysis](https://img.shields.io/badge/03-GROWTH_ANALYSIS-a855f7?style=flat-square)
+
+</div>
 
 ---
 
@@ -47,81 +80,185 @@ Data pertumbuhan diperoleh melalui pengamatan langsung dan input manual pengguna
 
 Project ini dikembangkan dengan beberapa tujuan:
 
-- 🌱 Memantau perkembangan tanaman jahe dan serai.
-- 📊 Menyimpan data pertumbuhan secara terstruktur.
+- 🌱 Mempermudah monitoring pertumbuhan tanaman jahe dan serai.
+- 📊 Menyimpan data perkembangan tanaman secara terstruktur.
 - 📸 Mendokumentasikan kondisi tanaman melalui foto.
 - 🧠 Menghadirkan representasi digital dari tanaman nyata.
-- 📈 Menganalisis perkembangan tanaman berdasarkan riwayat pengamatan.
+- 📈 Menampilkan grafik perkembangan tanaman berdasarkan hasil pengamatan.
+- 🌐 Menghubungkan kondisi lahan nyata dengan lingkungan digital.
 - 🚀 Menerapkan konsep Digital Twin dalam bidang pertanian.
 
 ---
 
 ## 🚀 SYSTEM FEATURES
 
-1. **Dashboard** – Menampilkan ringkasan kondisi tanaman.
-2. **Plant Management** – Mengelola data tanaman jahe dan serai.
-3. **Growth Monitoring** – Mencatat tinggi, jumlah daun, dan jumlah anakan.
-4. **Photo Documentation** – Menyimpan dokumentasi perkembangan tanaman.
-5. **Digital Twin Visualization** – Menampilkan representasi digital tanaman.
-6. **Growth Analytics** – Menampilkan grafik pertumbuhan.
-7. **Monitoring History** – Menampilkan riwayat pengamatan.
-8. **Report System** – Menghasilkan laporan perkembangan tanaman.
+| NO | FITUR | DESKRIPSI |
+|:---:|---|---|
+| 01 | Dashboard | Menampilkan ringkasan data tanaman |
+| 02 | Plant Management | Mengelola data jahe dan serai |
+| 03 | Growth Monitoring | Mencatat tinggi, daun, dan anakan |
+| 04 | Photo Documentation | Menyimpan foto perkembangan tanaman |
+| 05 | Digital Twin | Visualisasi digital tanaman |
+| 06 | Growth Analytics | Grafik pertumbuhan tanaman |
+| 07 | Monitoring History | Menampilkan riwayat pengamatan |
+| 08 | Report System | Membuat laporan perkembangan |
 
 ---
 
-## 🛠️ SYSTEM DEVELOPMENT
+## 🌾 PLANT MONITORING
 
-### SOFTWARE DEVELOPMENT LIFE CYCLE
+### 🌱 GINGER (TANAMAN JAHE)
 
-| STAGE | DEVELOPMENT PROCESS |
-|---|---|
-| 01 | PLANNING |
-| 02 | REQUIREMENT ANALYSIS |
-| 03 | SYSTEM DESIGN |
-| 04 | IMPLEMENTATION |
-| 05 | TESTING |
-| 06 | MAINTENANCE |
+Fokus pengamatan tanaman jahe:
+
+- Tinggi tanaman.
+- Jumlah daun.
+- Jumlah batang atau tunas.
+- Kondisi fisik tanaman.
+- Dokumentasi foto pertumbuhan.
+
+### 🌿 LEMONGRASS (TANAMAN SERAI)
+
+Fokus pengamatan tanaman serai:
+
+- Tinggi tanaman.
+- Jumlah daun.
+- Jumlah anakan.
+- Kondisi rumpun.
+- Dokumentasi foto pertumbuhan.
 
 ---
 
-## 💻 TOOLS & TECHNOLOGIES
+## 🖥️ SYSTEM DEVELOPMENT
 
-| Technology | Function |
+### SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC)
+
+Project ini dikembangkan melalui enam tahapan:
+
+| NO | TAHAPAN | KEGIATAN |
+|:---:|---|---|
+| 01 | PLANNING | Perencanaan project |
+| 02 | ANALYSIS | Analisis kebutuhan sistem |
+| 03 | DESIGN | Perancangan UI/UX, UML, dan database |
+| 04 | IMPLEMENTATION | Pengembangan aplikasi |
+| 05 | TESTING | Pengujian sistem |
+| 06 | MAINTENANCE | Pemeliharaan dan pengembangan |
+
+<div align="center">
+
+![Planning](https://img.shields.io/badge/01-PLANNING-64748b?style=for-the-badge)
+![Analysis](https://img.shields.io/badge/02-ANALYSIS-0ea5e9?style=for-the-badge)
+![Design](https://img.shields.io/badge/03-DESIGN-a855f7?style=for-the-badge)
+
+![Implementation](https://img.shields.io/badge/04-IMPLEMENTATION-2563eb?style=for-the-badge)
+![Testing](https://img.shields.io/badge/05-TESTING-22c55e?style=for-the-badge)
+![Maintenance](https://img.shields.io/badge/06-MAINTENANCE-f59e0b?style=for-the-badge)
+
+</div>
+
+---
+
+## 🛠️ TOOLS & TECHNOLOGIES
+
+| TECHNOLOGY | FUNCTION |
 |---|---|
-| HTML | Web Structure |
-| CSS | Web Design |
-| JavaScript | Interactive System |
-| Laravel | Backend Development |
-| MySQL | Database Management |
-| Three.js | 3D Visualization |
-| GitHub | Version Control |
+| HTML5 | Struktur halaman website |
+| CSS3 | Desain dan tampilan website |
+| JavaScript | Interaksi aplikasi |
+| Laravel | Backend development |
+| MySQL | Database management |
+| Three.js | Visualisasi objek 3D |
+| Chart.js | Grafik pertumbuhan |
+| GitHub | Version control |
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 ---
 
 ## 📸 PROJECT PREVIEW
 
-### Dashboard Monitoring
-<!-- Tambahkan screenshot dashboard di sini -->
+### 🌐 MAIN DASHBOARD
+<!-- Tambahkan screenshot dashboard aplikasi -->
 
-### Digital Twin Visualization
-<!-- Tambahkan screenshot visualisasi 3D di sini -->
+### 🌱 GINGER DIGITAL TWIN
+<!-- Tambahkan screenshot visualisasi digital tanaman jahe -->
 
-### Growth Monitoring
-<!-- Tambahkan screenshot grafik pertumbuhan di sini -->
+### 🌿 LEMONGRASS DIGITAL TWIN
+<!-- Tambahkan screenshot visualisasi digital tanaman serai -->
+
+### 📊 GROWTH MONITORING
+<!-- Tambahkan screenshot grafik pertumbuhan -->
 
 ---
 
 ## 👥 MEET THE TEAM
 
-<!-- Isi bagian ini jika project dikerjakan secara kelompok -->
+<div align="center">
+
+### 🌿 FOUR MEMBERS, ONE MISSION
 
 | MEMBER | NAME | ROLE |
-|---|---|---|
+|:---:|---|---|
 | 01 | Nama Anggota 1 | Project Leader |
 | 02 | Nama Anggota 2 | System Analyst |
 | 03 | Nama Anggota 3 | UI/UX Designer |
-| 04 | Nama Anggota 4 | Frontend Developer |
-| 05 | Nama Anggota 5 | Backend Developer |
+| 04 | Nama Anggota 4 | Developer |
+
+**COLLABORATION • INNOVATION • TECHNOLOGY**
+
+</div>
+
+---
+
+## 📁 PROJECT STRUCTURE
+
+```text
+agriculture-digital-twin/
+│
+├── public/
+├── resources/
+│   ├── views/
+│   ├── css/
+│   └── js/
+│
+├── app/
+│   ├── Models/
+│   └── Http/
+│
+├── database/
+│   └── migrations/
+│
+├── documentation/
+│   ├── use-case.png
+│   ├── activity-diagram.png
+│   ├── class-diagram.png
+│   └── erd.png
+│
+├── README.md
+└── .gitignore
+```
+
+---
+
+## 🔮 FUTURE DEVELOPMENT
+
+Pengembangan selanjutnya yang dapat dilakukan:
+
+- Visualisasi tanaman 3D yang lebih interaktif.
+- Analisis pola pertumbuhan tanaman.
+- Perbandingan pertumbuhan jahe dan serai.
+- Rekomendasi perawatan berdasarkan data pengamatan.
+- Pengembangan sistem prediksi pertumbuhan.
 
 ---
 
@@ -129,8 +266,13 @@ Project ini dikembangkan dengan beberapa tujuan:
 
 ## 🌱 ONE LAND, TWO PLANTS, ONE DIGITAL WORLD.
 
-**THANK YOU FOR VISITING!**
+### THANK YOU FOR VISITING!
 
-Agriculture Digital Twin System
+**AGRICULTURE DIGITAL TWIN SYSTEM**
+
+*Innovating Agriculture Through Digital Technology.*
+
+![Footer](https://img.shields.io/badge/BUILT_WITH-TEAMWORK-22c55e?style=for-the-badge)
+![Digital Future](https://img.shields.io/badge/FUTURE-IS_DIGITAL-2563eb?style=for-the-badge)
 
 </div>
